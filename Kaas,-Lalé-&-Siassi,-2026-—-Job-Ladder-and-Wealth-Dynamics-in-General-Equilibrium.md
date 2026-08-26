@@ -1,27 +1,73 @@
-### Kaas, Lalé & Siassi, 2026 — Job Ladder and Wealth Dynamics in General Equilibrium
-**Citation key:** `kaas2026jobladder`
-**Read on:** 2026-08-26
-**Status:** ✅ read closely
+# Notes: What I Can Take From Kaas et al. for My Proposal
 
-**One-line summary:**
-Combines an OLG incomplete-markets economy with a random-search job ladder (Cahuc-Postel-Vinay-Robin sequential bargaining) to show that search effort, job acceptance, and savings jointly decline with wealth and age — and that cutting UI benefits or tax progressivity raises output but lowers welfare, with sharply different effects by wealth and age.
+## Same result, different mechanism
+We both want the same result — wealthy workers end up in better jobs — but
+get there differently. **I use directed search** (workers choose which job
+market to apply to, trading wage against risk); **Kaas et al. use random
+search** (workers meet jobs by chance, then decide whether to accept, and
+how hard to search). That difference matters more than it first looks.
 
-**What it does (mechanism/method):**
-Households save in a risk-free asset, choose active/passive search on and off the job, and either accept or reject job offers based on a wealth-dependent reservation productivity. Wages are set by sequential bargaining (not Nash bargaining, not posted wages): whichever firm stands to lose the worker bids up to marginal product, and the worker captures fraction η of the resulting surplus. Firms post vacancies subject to free entry; capital and the interest rate are endogenous, closing a mutual-fund asset market. Calibrated to German PASS/SOEP data; solved as a stationary equilibrium via nested fixed points (θ, τ0, r).
+## My mechanism is cleaner — but I should say exactly why
+In Kaas et al., wealth pulls two ways at once: rich workers are pickier
+(good for job quality) but also search less (bad for it). **The wealth-job
+link only survives because their calibration happens to make pickiness
+win.** My directed-search setup doesn't have this problem — wealthier
+workers simply choose better markets, full stop.
 
-**Relevance to this project:**
-- [x] Confirms something already in the proposal
-- [x] Suggests a change to the model
-- [x] Suggests a change to the related-literature framing
-- [ ] Just background / no action needed
+- **Framing for the lit section:** not "directed search is the only way to
+  get this result," but "directed search delivers it as a clean structural
+  result, while random search delivers it only as a byproduct of two
+  competing forces that happen to net out the right way."
+- **Caveat to keep in my back pocket:** strip the effort margin out of
+  Kaas et al. (fixed search intensity, wealth only affecting which offers
+  get accepted) and their wealth-job link becomes just as clean as mine —
+  pickiness is the only channel left. So the honest claim isn't "random
+  search can't deliver a clean result," it's "random search only delivers a
+  clean result once you shut down the effort margin, and Kaas et al.'s own
+  evidence says that margin is real and matters empirically." Stronger,
+  more precise point — use this version.
 
-**Notes / open questions:**
-- My directed-search mechanism (wealth → submarket choice → better jobs) is cleaner than theirs: in their model wealth pulls two ways at once (pickier ↑ but search effort ↓), so the wealth-job link is a net, calibration-dependent result, not a structural guarantee. Worth noting in lit review that stripping their effort margin would make the result just as clean as mine — so the honest contrast is "random search needs the effort margin shut off to match directed search's cleanliness," not "random search can't do it."
-- Their decomposition (Appendix B.3) shows a lot of the "age" gradient in search/transitions is actually a wealth effect in disguise, concentrated in the first age groups — supports my choice to drop OLG entirely.
-- No on-the-job search in my current baseline is a real gap relative to their job-ladder machinery — a worker's sector is locked in at hire; flag explicitly as scope choice, not silently.
-- Their job-loss event study (earnings/consumption by wealth quartile, post-displacement) is a direct template for tracing my trade-liberalization shock dynamically instead of just via steady-state comparative statics.
-- Mutual-fund ownership (shared with E-S and my model) neutralizes any financial-channel inequality — worth stating explicitly as an isolating assumption.
-- Their floating interest rate roughly doubles the aggregate effect of a UI cut via capital-market amplification (GE vs PE in Table VII) — my fixed-R SOE assumption forgoes this channel; worth flagging, not fixing.
-- Random search + sequential bargaining is the standard pairing to avoid the Diamond paradox without wage posting/commitment — useful methodological contrast to cite.
+## Gap in my baseline: no on-the-job search
+My model has no on-the-job search — a worker's sector is locked in at the
+moment of hire. Kaas et al.'s job-ladder machinery is built entirely around
+workers climbing *after* they're hired, via later outside offers. Without
+it, a worker who starts at a domestic firm can only reach the export sector
+by going through unemployment again. **State this explicitly as a scope
+choice, not a silent gap.**
 
-**→ Feeds into:** [[Topic – Wealth, Job Search, and Trade proposal]]
+## Free empirical support: age is really wealth in disguise
+Kaas et al. show that a lot of what looks like an age effect in real data
+is really a wealth effect wearing an age costume (wealth, not age itself,
+drives reduced search/pickier behavior early in life). **Direct support for
+skipping an OLG/life-cycle structure** — I'm not losing the main mechanism,
+I'm isolating it.
+
+## Template worth stealing: the job-loss event study
+Kaas et al.'s job-loss event study — tracking earnings and consumption for
+displaced workers by wealth, over time, within a fixed stationary
+equilibrium — is a ready-made template for my trade-liberalization shock.
+
+- **Concretely:** shock the model with a fall in trade costs, simulate
+  cohorts of workers whose firms lose export status, track earnings/wealth/
+  sector by pre-shock wealth quartile.
+- **Why it matters:** turns my static comparative-statics exercise into a
+  dynamic, distributional one — arguably a more distinctive contribution
+  than either paper offers alone.
+
+## One device to keep, one limitation to flag
+- **Keep — mutual fund:** pooled firm ownership (shared with both papers)
+  quietly removes any *financial* channel of inequality — no one gets rich
+  just by owning more exporter equity. Worth stating explicitly, since it
+  isolates my labor-market channel from a confound other papers do allow.
+- **Flag — fixed interest rate:** Kaas et al.'s floating rate roughly
+  doubles the output effect of their UI cut through capital-market
+  amplification. My small-open-economy assumption fixes the rate, so I
+  won't capture that channel — a legitimate simplification, but name it as
+  one rather than leaving it implicit.
+
+## Bottom line
+Kaas et al. doesn't change my modeling choice — it strengthens the case for
+it, sharpens my justification for skipping age, hands me a concrete
+event-study design to steal for the trade shock, and flags two honest scope
+boundaries (no on-the-job search, no capital-market amplification) I should
+name up front rather than leave for a reviewer to find.
