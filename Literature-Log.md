@@ -72,4 +72,14 @@ Already-cited papers from the current proposal draft are pre-listed below as stu
 
 ---
 
+### Kaas, Lalé & Siassi (2026) — Job Ladder and Wealth Dynamics in General Equilibrium
+**Citation key:** `kaas2026jobladder`
+**Status:** ✅ read closely
+**One-line summary:** Random-search job-ladder model with sequential bargaining and OLG households, where wealth reduces both search effort and job acceptance — showing that wealth-driven job sorting can emerge without directed search, but only as a net effect of two competing forces.
+**Relevance to this project:** Sharpens why directed search is the better tool for my mechanism, supports dropping the OLG structure (age effects are mostly wealth effects), and its job-loss event study is a template for the trade-liberalization shock.
+**→ Feeds into:** [[Topic – Directed Search & Wealth Sorting]]
+
+---
+
+
 *(Add remaining entries — Chaumont & Shi 2022, Herkenhoff et al. 2023, Alves 2022, Uribe & Schmitt-Grohé 2017, Druedahl & Ravn 2024, Auclert et al. 2021, Guo et al. 2023, Helpman et al. 2010 — as you revisit each one closely.)*
